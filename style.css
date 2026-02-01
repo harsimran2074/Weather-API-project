@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  color:white;
+}
+body {
+  background-color: grey;
+}
+.container {
+  background: linear-gradient(200deg, #00feba, #5b548a);
+  margin: 100px auto 0;
+  width: 30vw;
+  border-radius: 20px;
+}
+.input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+  padding-top: 20px;
+}
+
+.input input {
+  height: 40px;
+  width: 50%;
+  border-radius: 20px;
+  border-style: none;
+  padding-left: 10px;
+  font-size: 1rem;
+}
+.btn {
+  background-color: white;
+  height: 40px;
+  width: 40px;
+  display: flex;
+  border-radius: 50%;
+  border-style: none;
+  margin-left: 20px;
+}
+.btn img {
+  transform: scale(0.4);
+}
+.btn :active {
+  height: 42px;
+  width: 42px;
+}
+.input input:focus {
+  border: none;
+  outline: none;
+}
+.weather {
+  height: 150px;
+  width: 150px;
+  display: block;
+  margin: auto;
+}
+.details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px 20px 20px;
+}
+h1 {
+  height: 78px;
+  width: 105px;
+  display: block;
+  margin: auto;
+  font-size: 4rem;
+}
+h2 {
+  height: 90px;
+  width: 75px;
+  display: block;
+  margin: auto;
+  font-size: 2rem;
+}
+.colomn {
+  display: flex;
+}
+.colomn img {
+  height: 50px;
+  width: 50px;
+  padding-right: 10px;
+}
+.detail2 {
+  font-size: 1.3rem;
+}
+p {
+  font-size: 2rem;
+  font-weight: 800;
+}

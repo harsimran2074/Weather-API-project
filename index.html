@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>weather app</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="input">
+        <input
+          type="text"
+          placeholder="enter the city"
+          class="myInput"
+          style="color: black"
+        />
+
+        <button class="btn"><img src="search.png" /></button>
+      </div>
+      
+      <img class="weather" src="rain.png" />
+      <h1 class="temp nothing" >22°C</h1>
+
+      <h2 class="city nothing "  >New York</h2>
+
+      <div class="details">
+        <div class="colomn">
+          <img src="humidity.png" />
+          <div class="detail2">
+            <p class="percent nothing " >50%</p>
+            <div class="humidity">humidity</div>
+          </div>
+        </div>
+
+        <div class="colomn">
+          <img src="wind.png" />
+          <div class="detail2">
+            <p class="windSpeed nothing ">50 km/h</p>
+
+            <div>wind Speed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
